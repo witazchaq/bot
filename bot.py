@@ -335,7 +335,7 @@ def tg(method, params=None):
         )
 
     return result["result"]
-  def send(chat_id, text, keyboard=None, parse_mode="Markdown"):
+    def send(chat_id, text, keyboard=None, parse_mode="Markdown"):
     params = {"chat_id": chat_id, "text": str(text)}
 
     if parse_mode:
